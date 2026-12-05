@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Annual Fest</h1>
+        <p>Join us for fun and exciting activities!</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="event1.jpg" alt="College cultural event" loading="lazy">
+            <h2>Cultural Event</h2>
+            <p>Enjoy music, dance and performances.</p>
+        </div>
+
+        <div class="card">
+            <img src="event2.jpg" alt="College sports event" loading="lazy">
+            <h2>Sports Event</h2>
+            <p>Participate in exciting sports activities.</p>
+        </div>
+
+        <div class="card">
+            <img src="event3.jpg" alt="College technical event" loading="lazy">
+            <h2>Technical Event</h2>
+            <p>Explore innovation and technology.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
