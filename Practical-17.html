@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transformations and Animations</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            margin: 40px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1) rotate(3deg);
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            transform: translateY(-5px);
+        }
+
+        .animated-box {
+            width: 80px;
+            height: 80px;
+            background-color: orange;
+            margin: 30px auto;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-80px);
+            }
+            to {
+                transform: translateX(80px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transforms, Transitions and Animations</h1>
+
+    <div class="card">
+        <h2>Welcome</h2>
+        <p>Hover over this card to see the transformation effect.</p>
+        <button>Explore</button>
+    </div>
+
+    <div class="animated-box"></div>
+
+</body>
+</html>
