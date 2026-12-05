@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo Classes and Elements</title>
+
+    <style>
+        a:hover {
+            color: red;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        li:first-child {
+            color: blue;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        h1::after {
+            content: "!";
+            color: green;
+        }
+
+        p::selection {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Pseudo Selectors</h1>
+
+    <h2>Hover Example</h2>
+    <a href="#">Move mouse over this link</a>
+
+    <h2>Focus Example</h2>
+    <input type="text" placeholder="Enter your name">
+
+    <h2>First Child Example</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h2>Pseudo Elements</h2>
+    <p>This paragraph demonstrates the first-letter pseudo element.</p>
+
+</body>
+</html>
