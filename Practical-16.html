@@ -1,55 +1,87 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>CSS Pseudo Classes and Elements</title>
+    <title>Pseudo Classes and Elements</title>
 
     <style>
-        a:hover {
-            color: red;
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
         }
 
         input:focus {
             background-color: lightyellow;
+            outline: 2px solid blue;
         }
 
-        li:first-child {
-            color: blue;
-        }
-
-        p::first-letter {
-            font-size: 30px;
-            color: red;
-        }
-
-        h1::after {
-            content: "!";
+        p:first-child {
             color: green;
         }
 
-        p::selection {
-            background-color: yellow;
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p::first-letter {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        ::selection {
+            background-color: lightblue;
+            color: black;
         }
     </style>
 </head>
+
 <body>
 
-    <h1>CSS Pseudo Selectors</h1>
+    <h1>CSS Pseudo-Classes and Elements</h1>
 
-    <h2>Hover Example</h2>
-    <a href="#">Move mouse over this link</a>
+    <div class="card">
+        <h2>Welcome</h2>
 
-    <h2>Focus Example</h2>
-    <input type="text" placeholder="Enter your name">
+        <p>Learn how CSS pseudo-classes and pseudo-elements work.</p>
 
-    <h2>First Child Example</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-    </ul>
+        <input type="text" placeholder="Enter your name">
 
-    <h2>Pseudo Elements</h2>
-    <p>This paragraph demonstrates the first-letter pseudo element.</p>
+        <br><br>
+
+        <button>Click Me</button>
+    </div>
 
 </body>
 </html>
