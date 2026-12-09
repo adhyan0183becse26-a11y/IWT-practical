@@ -1,0 +1,26 @@
+# Practical 12 – CSS Selectors
+
+**Aim:** To create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browser
+
+**Theory:**
+CSS selectors are used to target HTML elements for styling.
+- Element selector: Selects elements by tag name.
+- Class selector: Selects elements using a class.
+- ID selector: Selects an element using its unique ID.
+- Attribute selector: Selects elements based on attributes.
+- Combined selector: Applies styles to multiple or specific elements.
+- Specificity determines which CSS rule takes priority, while inheritance passes certain styles from parent to child elements.
+
+**Procedure:**
+1. Create an HTML document.
+2. Apply different CSS selectors.
+3. Set colors, fonts, and borders.
+4. Observe specificity and inheritance in the browser.
+
+**Output:** Successfully created a student profile webpage using different CSS selectors.
