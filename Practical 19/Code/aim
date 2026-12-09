@@ -1,0 +1,28 @@
+# Practical 19 – Student Portal Using Bootstrap
+
+**Aim:** To build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+**Requirements:**
+- HTML5
+- Bootstrap 5.3.3
+- Notepad++
+- Web Browser
+- Internet Connection
+
+**Theory:**
+Bootstrap is a front-end CSS framework used to create responsive and user-friendly websites.
+- **Navbar:** Provides website navigation.
+- **Cards:** Display information in organized sections.
+- **Grid:** Arranges content into responsive columns.
+- **Forms:** Collect user information.
+- **Buttons:** Allow users to perform actions.
+
+**Procedure:**
+1. Create an HTML document.
+2. Add the Bootstrap CDN links.
+3. Create a responsive navigation bar.
+4. Add course cards using Bootstrap grid components.
+5. Create a student feedback form.
+6. Test the webpage in a browser.
+
+**Output:** Successfully created a responsive student portal using Bootstrap components.
