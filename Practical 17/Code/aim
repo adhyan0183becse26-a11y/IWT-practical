@@ -1,0 +1,24 @@
+# Practical 17 – CSS Transforms, Transitions and Animations
+
+**Aim:** To develop a website using CSS transforms, transitions, and keyframe animations on images, buttons, cards, and other interface elements.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browser
+
+**Theory:**
+- **Transforms:** Change the appearance or position of elements using properties like scale, rotate, and translate.
+- **Transitions:** Create smooth changes between CSS property values.
+- **Animations:** Apply continuous or controlled movements using CSS keyframes.
+- **@keyframes:** Define the stages of an animation.
+
+**Procedure:**
+1. Create an HTML document.
+2. Design a card and button.
+3. Apply transform and transition properties.
+4. Create an animation using `@keyframes`.
+5. Observe the effects in a browser.
+
+**Output:** Successfully demonstrated CSS transformations, transitions, and animations on webpage elements.
