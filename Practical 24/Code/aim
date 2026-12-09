@@ -1,0 +1,33 @@
+# Practical 24 – Complete Responsive College Website Mini Project
+
+**Aim:** To develop a complete responsive website by integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Bootstrap 5.3.3
+- Notepad++
+- Web Browser
+- Internet Connection
+- GitHub account (for deployment)
+
+**Theory:**
+A responsive website adjusts its layout according to different screen sizes and devices.
+
+- **HTML5:** Provides the structure of the webpage.
+- **CSS3:** Adds styling, transitions, and visual effects.
+- **Bootstrap:** Provides responsive components such as navigation bars, cards, grids, and forms.
+- **Testing:** Ensures proper functionality and responsiveness.
+- **Deployment:** Makes the website accessible online through hosting services such as GitHub Pages.
+
+**Procedure:**
+1. Create an HTML document.
+2. Include Bootstrap CSS and JavaScript CDN links.
+3. Create a responsive navigation bar and header.
+4. Add course cards using the Bootstrap grid system.
+5. Create a contact form.
+6. Apply custom CSS styling and hover effects.
+7. Test the website on different screen sizes.
+8. Deploy the completed website using GitHub Pages.
+
+**Output:** Successfully developed a responsive college website mini project using HTML5, CSS3, and Bootstrap.
