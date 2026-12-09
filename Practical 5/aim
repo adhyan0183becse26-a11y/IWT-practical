@@ -1,0 +1,25 @@
+# Practical 5 – College Event Webpage Using HTML Multimedia
+
+**Aim:**  
+To create a college event webpage using HTML5 multimedia elements such as images, audio and video.
+
+**Requirements:**
+- HTML5
+- Notepad++
+- Web browser
+- Internet connection for external media links
+
+**Theory:**  
+HTML5 provides multimedia elements to display images, play audio and show videos on a webpage.
+
+- `<img>` is used to display images.
+- `<audio>` is used to embed audio with playback controls.
+- `<video>` is used to embed videos with playback controls.
+- `<source>` specifies the media file location and format.
+- `<ul>` and `<li>` are used to display event details in a list.
+
+**Procedure:**
+1. Open Notepad++ and create a new HTML file.
+2. Write the basic HTML5 document structure.
+3. Add a heading and introduction for the college event.
+4. Insert an
