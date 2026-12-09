@@ -1,0 +1,26 @@
+# Practical 20 – Debugging HTML and CSS Errors
+
+**Aim:** To identify and fix HTML/CSS errors, alignment issues, and broken links using browser inspection and debugging techniques.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browser with Developer Tools
+
+**Theory:**
+Debugging is the process of identifying and correcting errors in a webpage.
+- **HTML debugging:** Identifies incorrect or missing HTML elements and attributes.
+- **CSS debugging:** Fixes styling, spacing, alignment, and layout issues.
+- **Browser Developer Tools:** Help inspect HTML elements and CSS properties.
+- **Link testing:** Ensures hyperlinks lead to the correct websites.
+
+**Procedure:**
+1. Create an HTML webpage with CSS styling.
+2. Add headings, paragraphs, hyperlinks, and buttons.
+3. Open the webpage in a browser.
+4. Inspect elements using Developer Tools.
+5. Identify and correct HTML/CSS errors.
+6. Test hyperlinks and button functionality.
+
+**Output:** Successfully created and tested a college webpage with CSS styling, a working hyperlink, and an interactive button.
