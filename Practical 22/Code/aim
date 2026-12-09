@@ -1,0 +1,30 @@
+# Practical 22 – Deploying a Static Website on GitHub Pages
+
+**Aim:** To deploy a static website using GitHub Pages and make it accessible online.
+
+**Requirements:**
+- HTML5
+- CSS3
+- GitHub account
+- Web Browser
+- Internet Connection
+
+**Theory:**
+GitHub Pages is a hosting service that allows users to publish static websites directly from a GitHub repository.
+
+- **Repository:** Stores website files and code.
+- **HTML:** Defines webpage structure.
+- **CSS:** Styles the webpage.
+- **GitHub Pages:** Hosts the website online.
+- **Deployment:** Makes the website publicly accessible through a URL.
+
+**Procedure:**
+1. Create an HTML webpage.
+2. Create a repository on GitHub.
+3. Upload the HTML file to the repository.
+4. Open repository Settings.
+5. Navigate to Pages.
+6. Select the deployment branch and folder.
+7. Save the settings and open the published website link.
+
+**Output:** Successfully created a static website and prepared it for hosting using GitHub Pages.
