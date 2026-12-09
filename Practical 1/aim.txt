@@ -1,0 +1,22 @@
+# Practical 1 – Client-Server Architecture
+
+**Aim:** To understand Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+**Requirements:**
+- Google Chrome Web Browser
+- Internet Connection
+- Browser Developer Tools
+
+**Theory:**
+Client–Server Architecture is a model in which a client sends requests to a server, and the server processes them and sends back responses.
+
+HTTP (Hypertext Transfer Protocol) is used for communication between clients and servers.
+
+**Procedure:**
+1. Open a website in Google Chrome.
+2. Press F12 to open Developer Tools.
+3. Select the Network tab.
+4. Refresh the webpage.
+5. Observe HTTP requests and their responses.
+
+**Output:** Successfully observed HTTP requests and responses using Browser Developer Tools.
