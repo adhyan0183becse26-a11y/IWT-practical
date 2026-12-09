@@ -1,0 +1,25 @@
+# Practical 4 – Course Information Webpage Using HTML Lists and Tables
+
+**Aim:** To create a course information webpage using ordered lists, unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+**Requirements:**
+- HTML5
+- Notepad++
+- Web Browser
+
+**Theory:**
+HTML provides different elements to organize and present information.
+
+- **Ordered List (`ol`):** Displays numbered items.
+- **Unordered List (`ul`):** Displays bulleted items.
+- **Nested Lists:** Place one list inside another.
+- **Tables (`table`):** Organize information into rows and columns.
+- **Hyperlinks (`a`):** Connect to other webpages.
+- **Navigation (`nav`):** Provides links to different sections of a webpage.
+
+**Procedure:**
+1. Create an HTML5 document.
+2. Add navigation links to the course and evaluation sections.
+3. Display course modules using ordered and nested unordered lists.
+4. Create an evaluation table using table elements.
+5. Add a hyperlink to Chitkara University's website
