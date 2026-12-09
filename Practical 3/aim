@@ -1,0 +1,29 @@
+# Practical 3 – Department Webpage Using Semantic HTML5
+
+**Aim:** To create a department webpage using semantic HTML5 elements such as header, nav, section, article, aside, and footer.
+
+**Requirements:**
+- HTML5
+- Notepad++
+- Web Browser
+
+**Theory:**
+Semantic HTML elements clearly describe the purpose of different parts of a webpage.
+
+- **`header`:** Defines the introductory section.
+- **`nav`:** Contains navigation links.
+- **`section`:** Groups related content.
+- **`article`:** Contains independent content.
+- **`aside`:** Displays additional information.
+- **`footer`:** Contains contact or copyright information.
+
+**Procedure:**
+1. Create an HTML5 document.
+2. Add the department heading and introduction inside `header`.
+3. Create navigation links using `nav`.
+4. Add department information and courses using `section` and `article`.
+5. Display notices using `aside`.
+6. Add contact details in `footer`.
+7. Save and run the webpage in a browser.
+
+**Output
