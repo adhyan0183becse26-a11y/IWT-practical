@@ -1,0 +1,36 @@
+# Practical 9 – Student Portal Using HTML5
+
+**Aim:**  
+To design a basic college student portal using HTML5 elements, navigation links, buttons, sections and forms.
+
+**Requirements:**
+- HTML5
+- Notepad++
+- Web browser
+
+**Theory:**  
+HTML5 provides elements to structure interactive webpages.
+
+- `<header>` defines the top section of a webpage.
+- `<nav>` creates navigation links.
+- `<section>` divides content into different sections.
+- `<button>` creates clickable buttons.
+- `<form>` collects user information.
+- `<label>` describes form fields.
+- `<input>` accepts user input.
+- `<textarea>` allows users to enter longer text.
+- `<footer>` defines the bottom section of a webpage.
+
+**Procedure:**
+1. Open Notepad++ and create a new HTML file.
+2. Write the basic HTML5 document structure.
+3. Add a header displaying the student portal title.
+4. Create navigation links for Home, Profile and Feedback.
+5. Add a welcome section with a View Results button.
+6. Create a student profile section.
+7. Add a feedback form with name and feedback fields.
+8. Add a footer.
+9. Save the file as `Practical-09.html` and open it in a browser.
+
+**Output:**  
+A basic student portal displaying navigation links, student profile information, a results button, feedback form and footer.
