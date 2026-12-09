@@ -1,0 +1,26 @@
+# Practical 2 – Personal Profile Webpage
+
+**Aim:** To create a basic HTML5 personal profile webpage using document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+**Requirements:**
+- HTML5
+- Notepad++
+- Web Browser
+
+**Theory:**
+HTML (HyperText Markup Language) is used to structure webpage content.
+- **Headings (`h1`–`h6`):** Define titles and subheadings.
+- **Paragraph (`p`):** Displays text in paragraph form.
+- **Formatting tags (`b`, `i`, `u`):** Apply bold, italic, and underline formatting.
+- **Comments (`<!-- -->`):** Add notes that are not displayed on the webpage.
+- **Hyperlinks (`a`):** Connect webpages or external websites.
+
+**Procedure:**
+1. Create an HTML document with the basic HTML5 structure.
+2. Add personal information using headings and paragraphs.
+3. Apply bold, italic, and underline formatting to interests.
+4. Add an HTML comment.
+5. Insert a hyperlink to Chitkara University's website.
+6. Save the file and open it in a browser.
+
+**Output:** A personal profile webpage displaying personal information, interests, education, and a hyperlink to Chitkara University.
