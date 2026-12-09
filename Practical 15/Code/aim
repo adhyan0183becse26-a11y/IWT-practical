@@ -1,0 +1,25 @@
+# Practical 15 – Responsive News Portal
+
+**Aim:** To create a responsive webpage using viewport units, relative units, breakpoints, and media queries for mobile phones, tablets, and desktops.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browser
+
+**Theory:**
+Responsive web design allows webpages to adjust to different screen sizes.
+- **Viewport units:** Adjust dimensions according to the screen.
+- **Relative units:** Units like rem, vw and vh.
+- **Breakpoints:** Screen widths at which the layout changes.
+- **Media queries:** Apply different CSS styles for different screen sizes.
+
+**Procedure:**
+1. Create an HTML document.
+2. Add a news portal layout with header, news section and sidebar.
+3. Apply relative and viewport units.
+4. Use media queries for different screen sizes.
+5. Test the webpage on desktop and mobile views.
+
+**Output:** Successfully created a responsive news portal that adjusts its layout according to screen size.
