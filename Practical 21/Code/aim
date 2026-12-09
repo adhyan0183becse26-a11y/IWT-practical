@@ -1,0 +1,28 @@
+# Practical 21 – Cross-Browser and Responsive Testing
+
+**Aim:** To test a webpage across different browsers and screen sizes, identify compatibility issues, and improve responsiveness.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browsers
+- Desktop and mobile screen-size testing
+
+**Theory:**
+Cross-browser testing ensures that a website works correctly across different web browsers. Responsive testing checks whether a webpage adjusts properly to different screen sizes.
+
+- **Media Queries:** Apply CSS rules based on screen width.
+- **Flexbox:** Arranges webpage elements flexibly.
+- **Viewport:** Controls how a webpage is displayed on mobile devices.
+- **Image Optimization:** Improves loading performance and display.
+
+**Procedure:**
+1. Create an HTML webpage for a college event.
+2. Apply CSS styling and Flexbox layout.
+3. Add images with suitable alternative text.
+4. Use media queries to adjust the layout for smaller screens.
+5. Test the webpage in different browsers and screen sizes.
+6. Identify and correct display issues.
+
+**Output:** Successfully created a responsive college event webpage with three event cards that adjust to smaller screens.
