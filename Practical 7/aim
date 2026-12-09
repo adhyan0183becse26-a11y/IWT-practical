@@ -1,0 +1,33 @@
+# Practical 7 – Student Registration Form with HTML5 Validation
+
+**Aim:**  
+To create a student registration form using HTML5 validation attributes to ensure that users enter valid information.
+
+**Requirements:**
+- HTML5
+- Notepad++
+- Web browser
+
+**Theory:**  
+HTML5 provides built-in form validation attributes to check user input before form submission.
+
+- `required` makes a field compulsory.
+- `minlength` specifies the minimum number of characters.
+- `maxlength` specifies the maximum number of characters.
+- `type="email"` checks the email format.
+- `min` and `max` define the allowed numerical range.
+- `pattern` checks input against a specified format.
+- `type="date"` provides a date picker.
+- `type="tel"` accepts telephone numbers.
+
+**Procedure:**
+1. Open Notepad++ and create a new HTML file.
+2. Write the basic HTML5 document structure.
+3. Add fields for name, email, password, age, phone number and date of birth.
+4. Apply validation attributes to the input fields.
+5. Add Register and Reset buttons.
+6. Save the file as `Practical-07.html`.
+7. Open it in a browser and test the validation by entering valid and invalid values.
+
+**Output:**  
+A student registration form that checks required fields, email format, password length, age range and 10-digit phone number before submission.
