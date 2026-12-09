@@ -1,0 +1,26 @@
+# Practical 18 – Bootstrap Grid System and Utility Classes
+
+**Aim:** To develop a webpage layout using Bootstrap Grid System and Utility Classes.
+
+**Requirements:**
+- HTML5
+- Bootstrap 5.3.3
+- Notepad++
+- Web Browser
+- Internet Connection
+
+**Theory:**
+Bootstrap is a CSS framework used to create responsive webpages.
+- **Container:** Provides a layout wrapper.
+- **Row:** Creates a horizontal group of columns.
+- **Grid System:** Divides the layout into responsive columns.
+- **Utility Classes:** Apply styling such as colors, spacing, alignment, and backgrounds.
+
+**Procedure:**
+1. Create an HTML document.
+2. Include the Bootstrap CSS CDN link.
+3. Create a container and row.
+4. Divide the layout into three columns using `col-md-4`.
+5. Apply Bootstrap utility classes for colors, spacing, and alignment.
+
+**Output:** Successfully created a responsive college website layout using Bootstrap Grid System.
