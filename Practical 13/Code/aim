@@ -1,0 +1,27 @@
+# Practical 13 – CSS Box Model
+
+**Aim:** To design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browser
+
+**Theory:**
+The CSS Box Model describes how elements are structured using four parts:
+- Content: Actual text or image.
+- Padding: Space around the content.
+- Border: Surrounds the padding and content.
+- Margin: Space outside the border.
+
+The `box-sizing` property controls how the width and height of an element are calculated.
+
+**Procedure:**
+1. Create an HTML document.
+2. Design a product card using a div element.
+3. Apply width, height, margin, and padding.
+4. Add borders and background colors.
+5. Apply the box-sizing property.
+
+**Output:** Successfully designed a product card layout using the CSS Box Model.
