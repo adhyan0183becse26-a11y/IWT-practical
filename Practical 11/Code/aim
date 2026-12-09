@@ -1,0 +1,24 @@
+# Practical 11 – CSS Styling
+
+**Aim:** To create and style a webpage using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browser
+
+**Theory:**
+CSS (Cascading Style Sheets) is used to style HTML webpages.
+- **Inline CSS:** Applied directly using the style attribute.
+- **Internal CSS:** Written inside the style tag in the HTML document.
+- **External CSS:** Written in a separate .css file and linked using the link tag.
+
+**Procedure:**
+1. Create an HTML document.
+2. Apply inline CSS using the style attribute.
+3. Add internal CSS inside the style tag.
+4. Link an external CSS file.
+5. Open the webpage in a browser.
+
+**Output:** Successfully demonstrated inline, internal, and external CSS styling.
