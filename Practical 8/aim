@@ -1,0 +1,34 @@
+# Practical 8 – Online College Courses Webpage Using HTML5 Meta Tags
+
+**Aim:**  
+To create an online college courses webpage using HTML5 meta tags, favicon, semantic elements and SEO-related information.
+
+**Requirements:**
+- HTML5
+- Notepad++
+- Web browser
+- Favicon image (`favicon.ico`)
+
+**Theory:**  
+HTML5 provides features that help describe and structure webpages.
+
+- `<meta charset>` defines the character encoding.
+- Description and keywords meta tags provide information about the webpage.
+- `<meta name="author">` specifies the author.
+- Viewport meta tag helps make webpages responsive.
+- `<title>` defines the browser tab title.
+- `<link rel="icon">` adds a favicon.
+- Semantic elements such as `<header>`, `<nav>`, `<section>` and `<footer>` organize webpage content.
+
+**Procedure:**
+1. Open Notepad++ and create a new HTML file.
+2. Write the basic HTML5 document structure.
+3. Add meta tags for character encoding, description, keywords, author and viewport.
+4. Set the webpage title and link a favicon.
+5. Create a header and navigation menu.
+6. Add sections displaying available courses and college information.
+7. Add a footer.
+8. Save the file as `Practical-08.html` and open it in a browser.
+
+**Output:**  
+An online college courses webpage displaying course information, navigation links, college details and a favicon.
