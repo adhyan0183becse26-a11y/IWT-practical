@@ -1,0 +1,21 @@
+# Practical 14 – Food Menu Using CSS Flexbox
+
+**Aim:** To develop a responsive food menu using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browser
+
+**Theory:**
+CSS Flexbox is a layout model used to arrange elements in rows or columns. It provides properties such as flex-direction, flex-wrap, justify-content, align-items, and gap to control alignment and spacing.
+
+**Procedure:**
+1. Create an HTML document.
+2. Create a menu container using a div element.
+3. Apply `display: flex` to the container.
+4. Add food items as individual cards.
+5. Apply Flexbox properties for alignment, wrapping, and spacing.
+
+**Output:** Successfully created a food menu displaying Pizza, Burger, and Pasta in a flexible card layout.
