@@ -1,0 +1,25 @@
+# Practical 16 – CSS Pseudo-Classes and Pseudo-Elements
+
+**Aim:** To develop a webpage using CSS pseudo-classes and pseudo-elements, including `::before` and `::after`, to insert decorative or functional content without modifying HTML.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browser
+
+**Theory:**
+- **Pseudo-classes:** Define special states of elements, such as `:hover`, `:focus`, and `:first-child`.
+- **Pseudo-elements:** Style specific parts of elements or insert content.
+- `::before` and `::after` insert content before or after an element's content.
+- `::first-letter` styles the first letter of text.
+- `::selection` styles selected text.
+
+**Procedure:**
+1. Create an HTML document.
+2. Apply pseudo-classes to buttons, inputs, and paragraphs.
+3. Use `::before` and `::after` to insert decorative symbols.
+4. Apply other pseudo-elements.
+5. Open the webpage in a browser and observe the effects.
+
+**Output:** Successfully created a webpage demonstrating CSS pseudo-classes and pseudo-elements.
