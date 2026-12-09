@@ -1,0 +1,20 @@
+# Practical 10 – Web Accessibility
+
+**Aim:** To improve a college/student webpage using semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, and keyboard-friendly navigation.
+
+**Requirements:**
+- HTML5
+- Notepad++
+- Web Browser (Google Chrome)
+
+**Theory:**
+Web accessibility makes websites usable by a wider range of people. Semantic HTML provides meaningful structure, labels help identify form fields, alt attributes describe images, and keyboard-friendly navigation improves accessibility.
+
+**Procedure:**
+1. Create the HTML webpage.
+2. Use semantic elements like header, nav, main, section and footer.
+3. Add alternative text to images.
+4. Associate labels with form controls.
+5. Test keyboard navigation.
+
+**Output:** Successfully created an accessible student portal webpage.
