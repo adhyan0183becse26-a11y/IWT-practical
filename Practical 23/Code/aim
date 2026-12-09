@@ -1,0 +1,29 @@
+# Practical 23 – Website Maintenance and Updates
+
+**Aim:** To maintain and update a deployed website by modifying content, checking broken links, and validating HTML, CSS, accessibility, and responsiveness.
+
+**Requirements:**
+- HTML5
+- CSS3
+- Notepad++
+- Web Browser
+- GitHub account (for deployed website updates)
+
+**Theory:**
+Website maintenance involves regularly updating and improving a website to ensure its proper functioning.
+
+- **Content Updates:** Modify existing webpage information.
+- **Broken Links:** Identify and correct invalid hyperlinks.
+- **HTML/CSS Validation:** Check code for errors.
+- **Accessibility:** Ensure content is accessible to different users.
+- **Responsive Design:** Ensure the website works across different screen sizes.
+
+**Procedure:**
+1. Create or open an existing college website.
+2. Update webpage content and navigation links.
+3. Check hyperlinks for errors.
+4. Validate HTML and CSS.
+5. Test accessibility and responsiveness.
+6. Upload updated files to GitHub if the website is deployed.
+
+**Output:** Successfully created an updated,
